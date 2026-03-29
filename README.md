@@ -54,6 +54,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Contact
 
-Your Name - your.email@example.com
+Your Name - Vladislav Dvorkin
 
-Project Link: [https://github.com/yourusername/yourproject](https://github.com/yourusername/yourproject)
+Project Link: [https://github.com/DvorkinVlad/homeWork2](https://github.com/DvorkinVlad/homeWork2)
